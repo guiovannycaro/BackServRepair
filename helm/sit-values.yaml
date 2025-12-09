@@ -1,0 +1,15 @@
+#
+# <<ENVIRONMENT-NAME>>-values.yaml
+#
+# where the <<ENVIRONMENT-NAME>> is the environment that you setup in harness
+# you will need one of these files in each of the environments in your manifest
+
+# Secrets Management Gateway -> para el SecretAgentClient
+environment: DEV
+
+activeSpringProfiles: 'sit'
+
+# url services
+externalUrlCyberArk:
+keyCyberArk:
+

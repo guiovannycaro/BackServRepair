@@ -1,0 +1,17 @@
+# This is a file in which you can specify environment-specific parameters
+# It is required by harness and your build will fail if it is not named correctly
+# Harness looks in your repo for the files with the below pattern
+#
+# <<ENVIRONMENT-NAME>>-values.yaml
+#
+# where the <<ENVIRONMENT-NAME>> is the environment that you setup in harness
+# you will need one of these files in each of the environments in your manifest
+
+# Secrets Management Gateway -> para el SecretAgentClient
+environment: PROD
+
+activeSpringProfiles: 'prod'
+
+# url services
+externalUrlCyberArk: https://baca-api-cyberack-icq-nsst-balanza-cambiaria-147538.apps.namicgmmw036p.ecs.dyn.nsroot.net/secret
+keyCyberArk: baca_oracle_prd_secret_aicadm

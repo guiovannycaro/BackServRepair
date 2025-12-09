@@ -1,0 +1,10 @@
+# JAVA
+lsImageBase: LS_IMAGE_BASE
+
+# Readiness probe relative path
+readinessProbePort: 8080
+readinessProbePath: "/actuator/health/readiness"
+
+# Liveness probe relative path
+livenessProbePort: 8080
+livenessProbePath: "/actuator/health/liveness"

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: maven-spring-boot-service
+  labels:
+    app: maven-spring-boot
+spec:
+  selector:
+    app: maven-spring-boot
+  ports:
+    - port: 8080
+      targetPort: 8080
+  sessionAffinity: None

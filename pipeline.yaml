@@ -1,0 +1,10 @@
+version: v1
+task:
+  - ref: java-maven-build
+    params:
+      - name: jdk-version
+        value: '17'
+      - ref: container-image-build
+        runAfter:
+        - java-maven-build
+        - ref: helm-chart-publish
